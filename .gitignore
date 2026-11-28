@@ -7,10 +7,8 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Large generated artifacts; regenerate by running the experiments
+# Large generated embeddings; regenerate by running experiment 3
 result/embeddings/
-result/*.pth
-result/*.joblib
 
 # Project notes: keep only the two repository documents
 *.md

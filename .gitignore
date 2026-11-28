@@ -1,0 +1,23 @@
+# Local datasets and report/PPT materials (see repo_target.md)
+data/
+material/
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large generated artifacts; regenerate by running the experiments
+result/embeddings/
+result/*.pth
+result/*.joblib
+
+# Project notes: keep only the two repository documents
+*.md
+!README.md
+!data_readme.md
+
+# Editor / OS files
+.DS_Store
+.vscode/
+*.log

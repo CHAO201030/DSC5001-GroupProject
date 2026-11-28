@@ -1,0 +1,228 @@
+{
+  "models": {
+    "M0": {
+      "display": "M0 Majority",
+      "hidden_dim": null,
+      "splits": {
+        "yelp_test.csv": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "roc_auc": null,
+          "pr_auc": null,
+          "brier": null,
+          "ece": null
+        },
+        "imdb_test.csv": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "roc_auc": null,
+          "pr_auc": null,
+          "brier": null,
+          "ece": null
+        },
+        "steam_test.csv": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "roc_auc": null,
+          "pr_auc": null,
+          "brier": null,
+          "ece": null
+        }
+      },
+      "drops": {
+        "imdb": 0.0,
+        "steam": 0.0
+      }
+    },
+    "M1": {
+      "display": "M1 TF-IDF + LR",
+      "hidden_dim": null,
+      "splits": {
+        "yelp_test.csv": {
+          "accuracy": 0.9322,
+          "macro_f1": 0.9321999755919912,
+          "roc_auc": 0.98307728,
+          "pr_auc": 0.9840602699104003,
+          "brier": 0.05703211920311303,
+          "ece": 0.07169455879262637
+        },
+        "imdb_test.csv": {
+          "accuracy": 0.823,
+          "macro_f1": 0.8222396907155409,
+          "roc_auc": 0.91407488,
+          "pr_auc": 0.9135105364141787,
+          "brier": 0.12794560803620866,
+          "ece": 0.06366205061583569
+        },
+        "steam_test.csv": {
+          "accuracy": 0.6842,
+          "macro_f1": 0.6840328533794378,
+          "roc_auc": 0.7679804000000001,
+          "pr_auc": 0.7841248958233245,
+          "brier": 0.19542651458342086,
+          "ece": 0.021801855248438022
+        }
+      },
+      "drops": {
+        "imdb": 0.10996028487645026,
+        "steam": 0.24816712221255344
+      }
+    },
+    "M2-16": {
+      "display": "M2 TF-IDF + MLP (16)",
+      "hidden_dim": 16,
+      "splits": {
+        "yelp_test.csv": {
+          "accuracy": 0.9366,
+          "macro_f1": 0.9365841688719172,
+          "roc_auc": 0.98606912,
+          "pr_auc": 0.9869181356195539,
+          "brier": 0.04778394475579262,
+          "ece": 0.04525161095857621
+        },
+        "imdb_test.csv": {
+          "accuracy": 0.8092,
+          "macro_f1": 0.8072571209402167,
+          "roc_auc": 0.91366784,
+          "pr_auc": 0.9122449443407705,
+          "brier": 0.13449853658676147,
+          "ece": 0.06897089335918424
+        },
+        "steam_test.csv": {
+          "accuracy": 0.7016,
+          "macro_f1": 0.7001306401366697,
+          "roc_auc": 0.7855167200000001,
+          "pr_auc": 0.7917898772818244,
+          "brier": 0.19988739490509033,
+          "ece": 0.09051770979166032
+        }
+      },
+      "training": {
+        "epochs_run": 5,
+        "best_epoch": 2,
+        "best_val_macro_f1": 0.9387917638197396
+      },
+      "drops": {
+        "imdb": 0.12932704793170047,
+        "steam": 0.2364535287352475
+      }
+    },
+    "M2-256": {
+      "display": "M2 TF-IDF + MLP (256)",
+      "hidden_dim": 256,
+      "splits": {
+        "yelp_test.csv": {
+          "accuracy": 0.9372,
+          "macro_f1": 0.9371937193719372,
+          "roc_auc": 0.9846432,
+          "pr_auc": 0.9857185730897439,
+          "brier": 0.047659508883953094,
+          "ece": 0.008347133004665353
+        },
+        "imdb_test.csv": {
+          "accuracy": 0.8292,
+          "macro_f1": 0.828700490630679,
+          "roc_auc": 0.9125953600000001,
+          "pr_auc": 0.9102247365870938,
+          "brier": 0.12574252486228943,
+          "ece": 0.05467229084968565
+        },
+        "steam_test.csv": {
+          "accuracy": 0.6838,
+          "macro_f1": 0.6830389765827752,
+          "roc_auc": 0.7721796000000001,
+          "pr_auc": 0.781441965686188,
+          "brier": 0.20871083438396454,
+          "ece": 0.12031392190456391
+        }
+      },
+      "training": {
+        "epochs_run": 4,
+        "best_epoch": 1,
+        "best_val_macro_f1": 0.9343923475234152
+      },
+      "drops": {
+        "imdb": 0.10849322874125822,
+        "steam": 0.25415474278916195
+      }
+    },
+    "M3-16": {
+      "display": "M3 MiniLM + MLP (16)",
+      "hidden_dim": 16,
+      "splits": {
+        "yelp_test.csv": {
+          "accuracy": 0.8848,
+          "macro_f1": 0.8847997050872449,
+          "roc_auc": 0.94770488,
+          "pr_auc": 0.9339015620646897,
+          "brier": 0.09228982031345367,
+          "ece": 0.07024477312564853
+        },
+        "imdb_test.csv": {
+          "accuracy": 0.735,
+          "macro_f1": 0.7299008632205333,
+          "roc_auc": 0.8348184799999999,
+          "pr_auc": 0.8218205892209183,
+          "brier": 0.1924816071987152,
+          "ece": 0.08557330691814422
+        },
+        "steam_test.csv": {
+          "accuracy": 0.703,
+          "macro_f1": 0.6901297110769427,
+          "roc_auc": 0.7935804,
+          "pr_auc": 0.7898935026722524,
+          "brier": 0.2269044667482376,
+          "ece": 0.1316976579785347
+        }
+      },
+      "training": {
+        "epochs_run": 15,
+        "best_epoch": 12,
+        "best_val_macro_f1": 0.893399654614881
+      },
+      "drops": {
+        "imdb": 0.15489884186671166,
+        "steam": 0.19466999401030227
+      }
+    },
+    "M3-256": {
+      "display": "M3 MiniLM + MLP (256)",
+      "hidden_dim": 256,
+      "splits": {
+        "yelp_test.csv": {
+          "accuracy": 0.8924,
+          "macro_f1": 0.8923937846650023,
+          "roc_auc": 0.9580604799999999,
+          "pr_auc": 0.9608836693095337,
+          "brier": 0.07958074659109116,
+          "ece": 0.012551947712898292
+        },
+        "imdb_test.csv": {
+          "accuracy": 0.7282,
+          "macro_f1": 0.721150403347016,
+          "roc_auc": 0.8419882399999999,
+          "pr_auc": 0.8422744094057334,
+          "brier": 0.18417438864707947,
+          "ece": 0.0971915899515152
+        },
+        "steam_test.csv": {
+          "accuracy": 0.6928,
+          "macro_f1": 0.676814685540689,
+          "roc_auc": 0.79375136,
+          "pr_auc": 0.8065361114256482,
+          "brier": 0.22324450314044952,
+          "ece": 0.15600667412281038
+        }
+      },
+      "training": {
+        "epochs_run": 7,
+        "best_epoch": 4,
+        "best_val_macro_f1": 0.8981924703151045
+      },
+      "drops": {
+        "imdb": 0.17124338131798633,
+        "steam": 0.21557909912431328
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "experiment": "e0",
+  "model": "majority",
+  "majority_label": 0,
+  "tie": true,
+  "train_counts": {
+    "0": 25000,
+    "1": 25000
+  },
+  "splits": {
+    "yelp_test.csv": {
+      "n": 5000,
+      "positive": 2500,
+      "negative": 2500,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "negative_f1": 0.6666666666666666,
+      "positive_f1": 0.0,
+      "labels": [
+        0,
+        1
+      ]
+    },
+    "imdb_test.csv": {
+      "n": 5000,
+      "positive": 2500,
+      "negative": 2500,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "negative_f1": 0.6666666666666666,
+      "positive_f1": 0.0,
+      "labels": [
+        0,
+        1
+      ]
+    },
+    "steam_test.csv": {
+      "n": 5000,
+      "positive": 2500,
+      "negative": 2500,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "negative_f1": 0.6666666666666666,
+      "positive_f1": 0.0,
+      "labels": [
+        0,
+        1
+      ]
+    },
+    "imdb_test_lengthmatched.csv": {
+      "n": 4880,
+      "positive": 2502,
+      "negative": 2378,
+      "accuracy": 0.4872950819672131,
+      "macro_f1": 0.3276384678974924,
+      "negative_f1": 0.6552769357949848,
+      "positive_f1": 0.0,
+      "labels": [
+        0,
+        1
+      ]
+    },
+    "steam_test_lengthmatched.csv": {
+      "n": 5000,
+      "positive": 2500,
+      "negative": 2500,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "negative_f1": 0.6666666666666666,
+      "positive_f1": 0.0,
+      "labels": [
+        0,
+        1
+      ]
+    },
+    "steam_test_min5.csv": {
+      "n": 3864,
+      "positive": 1862,
+      "negative": 2002,
+      "accuracy": 0.5181159420289855,
+      "macro_f1": 0.3412887828162291,
+      "negative_f1": 0.6825775656324582,
+      "positive_f1": 0.0,
+      "labels": [
+        0,
+        1
+      ]
+    }
+  }
+}
